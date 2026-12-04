@@ -1,7 +1,7 @@
 <!-- Animated Typing Banner -->
 <p align="center">
   <a href="https://github.com/PathaMikhilesh">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&duration=2000&pause=500&color=00F5FF&background=000000&center=true&vCenter=true&width=850&height=65&lines=Python+Developer;Artificial+Intelligence;Machine+Learning;Data+Science;Frontend+Developer;AWS+Practitioner;Always+Learning+New+Tech" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&duration=2000&pause=500&color=00F5FF&background=000000&center=true&vCenter=true&width=850&height=65&lines=Python;Artificial+Intelligence;Machine+Learning;Data+Science;Html+Css;AWS;Always+Learning+New+Tech" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -12,7 +12,7 @@
 
 <!-- Profile Title -->
 <h2 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2500&pause=800&color=00C2FF&center=true&vCenter=true&width=800&lines=Python+%26+Data+Science+Developer" alt="Profile title"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2500&pause=800&color=00C2FF&center=true&vCenter=true&width=800&lines=Full+Stack+Python+%26+Data+Science+Developer" alt="Profile title"/>
 </h2>
 
 <!-- Profile Description -->
@@ -113,7 +113,7 @@
 
 <!-- Footer Message -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=550&lines=Thank+you+for+visiting!;Keep+Learning.+Keep+Building." alt="Footer message"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=550&lines=Keep+Learning.+Keep+Building." alt="Footer message"/>
 </p>
 
 ---
